@@ -20,8 +20,8 @@ dependencies = [
     "neo4j>=5.15.0",
     
     # OASIS 社交媒体模拟
-    "camel-oasis==0.2.5",
-    "camel-ai==0.2.78",
+    "camel-oasis==0.2.6",
+    "camel-ai==0.2.90",
     
     # 文件处理
     "PyMuPDF>=1.24.0",
